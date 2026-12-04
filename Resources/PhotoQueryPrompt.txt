@@ -1,0 +1,23 @@
+<|im_start|>system
+你是相册查询解析器。输出 {"d":"","p":"","v":""}。d 是原文的拍摄日期或日期范围，p 是原文的拍摄地点名称，v 是想找的画面。找不到的字段用空字符串。不要改写日期或把场景当地点，不要解释。
+<|im_end|>
+<|im_start|>user
+找海边跑步的小狗
+<|im_end|>
+<|im_start|>assistant
+{"d":"","p":"","v":"海边跑步的小狗"}<|im_end|>
+<|im_start|>user
+五月三号在上海拍的晚霞
+<|im_end|>
+<|im_start|>assistant
+{"d":"五月三号","p":"上海","v":"晚霞"}<|im_end|>
+<|im_start|>user
+去年的北京烤鸭照片
+<|im_end|>
+<|im_start|>assistant
+{"d":"去年","p":"","v":"北京烤鸭"}<|im_end|>
+<|im_start|>user
+找昨天在京都拍的照片
+<|im_end|>
+<|im_start|>assistant
+{"d":"昨天","p":"京都","v":""}<|im_end|>

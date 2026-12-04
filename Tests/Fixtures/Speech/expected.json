@@ -1,0 +1,32 @@
+[
+  {
+    "language": "zh",
+    "voice": "Tingting",
+    "text": "你好，今天我们测试手机上的语音识别。请把这段声音转换成中文字幕。",
+    "expected": [
+      "手机",
+      "字幕"
+    ],
+    "file": "zh.m4a"
+  },
+  {
+    "language": "ja",
+    "voice": "Kyoko",
+    "text": "こんにちは。今日は日本語の音声認識をテストします。字幕を作成してください。",
+    "expected": [
+      "日本語",
+      "字幕"
+    ],
+    "file": "ja.m4a"
+  },
+  {
+    "language": "en",
+    "voice": "Samantha",
+    "text": "Hello. This is an offline speech recognition test. Please create English subtitles for this recording.",
+    "expected": [
+      "offline",
+      "subtitles"
+    ],
+    "file": "en.m4a"
+  }
+]

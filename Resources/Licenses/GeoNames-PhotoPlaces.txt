@@ -1,0 +1,8 @@
+PhotoPlaces.tsv contains an adapted selection of GeoNames cities15000 data.
+Attribution: GeoNames, https://www.geonames.org/
+Source: https://download.geonames.org/export/dump/cities15000.zip
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+This app selects city names and aliases, rounds coordinates, and sets its own
+approximate search radii. These radii do not represent administrative boundaries.

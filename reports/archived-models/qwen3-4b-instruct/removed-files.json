@@ -1,0 +1,154 @@
+{
+  "config.json": {
+    "bytes": 67,
+    "sha256": "4d94b801ff5bfcf173898ec2a47988f9fec3a93a621200875d9cc732f5bf9a20"
+  },
+  "generation_config.json": {
+    "bytes": 238,
+    "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48"
+  },
+  "merges.txt": {
+    "bytes": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  "meta.yaml": {
+    "bytes": 2127,
+    "sha256": "6a4071e01960e1d8c5d133f7f327dbd940e8ddcb313c299c35dc4cd70044669d"
+  },
+  "meta_progress.yaml": {
+    "bytes": 1156,
+    "sha256": "de100ccbbb8daebe8764d686ad5d1ba7f2ff3fd5e36df91266b9ec216f5fa136"
+  },
+  "qwen_FFN_PF_lut4_chunk_01of04.mlmodelc/analytics/coremldata.bin": {
+    "bytes": 243,
+    "sha256": "85c2f8ae2ad27f9f422c977c0ba4fc4323cd4a759ba1ddd1d9e4d89c3720941e"
+  },
+  "qwen_FFN_PF_lut4_chunk_01of04.mlmodelc/coremldata.bin": {
+    "bytes": 981,
+    "sha256": "41342bbaaa20a2d667b143e76b4e8de997e6fed871a5598c6b1c23a1fd94eaa1"
+  },
+  "qwen_FFN_PF_lut4_chunk_01of04.mlmodelc/metadata.json": {
+    "bytes": 10180,
+    "sha256": "cd8b89befba7d4fbb8830b99201dcd3a22408b9d714564c37e7a3a57016a6006"
+  },
+  "qwen_FFN_PF_lut4_chunk_01of04.mlmodelc/model.mil": {
+    "bytes": 702622,
+    "sha256": "4c60ff720255da1c1be55dc49afa43d0e6dcc313baec85d3090df884a03127aa"
+  },
+  "qwen_FFN_PF_lut4_chunk_01of04.mlmodelc/weights/weight.bin": {
+    "bytes": 459572032,
+    "sha256": "312c1e274767916de142c4cb76ac9ae79886552e5e7dd64cf177ecb5d9138c75"
+  },
+  "qwen_FFN_PF_lut4_chunk_02of04.mlmodelc/analytics/coremldata.bin": {
+    "bytes": 243,
+    "sha256": "9039063aed1d67a05c9141642f717a2d74f07eed72effb25bef7bb2cd9addf69"
+  },
+  "qwen_FFN_PF_lut4_chunk_02of04.mlmodelc/coremldata.bin": {
+    "bytes": 981,
+    "sha256": "3e73515c6b0398aeb60c2a8105fba92f8c1753a979441d8a2853881f0275f01f"
+  },
+  "qwen_FFN_PF_lut4_chunk_02of04.mlmodelc/metadata.json": {
+    "bytes": 10180,
+    "sha256": "693385fb5a5edbd4c1791010be4dc6f2330d2d9aa8e3be5b7848741bf08e2786"
+  },
+  "qwen_FFN_PF_lut4_chunk_02of04.mlmodelc/model.mil": {
+    "bytes": 702978,
+    "sha256": "3e285fcbe62a971b69a2d3689e6bdeae65edde36ed266dd4ad82f1362da2706b"
+  },
+  "qwen_FFN_PF_lut4_chunk_02of04.mlmodelc/weights/weight.bin": {
+    "bytes": 459572032,
+    "sha256": "f22f53fd04c5e3341bad930f438dd896929f5f39f78b94165e3401e9f8f12c01"
+  },
+  "qwen_FFN_PF_lut4_chunk_03of04.mlmodelc/analytics/coremldata.bin": {
+    "bytes": 243,
+    "sha256": "698150e980df12e2a3aa16ac80f3377d85ec5490e47198f1a04e0e33eff095f1"
+  },
+  "qwen_FFN_PF_lut4_chunk_03of04.mlmodelc/coremldata.bin": {
+    "bytes": 981,
+    "sha256": "fa06fc376b139eccd6e347df26ea2198c04bfb2c18771343cc247f71d479a65b"
+  },
+  "qwen_FFN_PF_lut4_chunk_03of04.mlmodelc/metadata.json": {
+    "bytes": 10180,
+    "sha256": "33ac007253cba7231750701341adc05622c8e10194937a4348bc69d9b37acbac"
+  },
+  "qwen_FFN_PF_lut4_chunk_03of04.mlmodelc/model.mil": {
+    "bytes": 703018,
+    "sha256": "ddecbdab7e74dfb7c1138b8d27e0458a8a7beb634d1351f4b4d668e1d5241073"
+  },
+  "qwen_FFN_PF_lut4_chunk_03of04.mlmodelc/weights/weight.bin": {
+    "bytes": 459572032,
+    "sha256": "ed649038f45e79c2ca712d036a4a2fbbd2ddcc29ca1d128237d331c0bee0a20d"
+  },
+  "qwen_FFN_PF_lut4_chunk_04of04.mlmodelc/analytics/coremldata.bin": {
+    "bytes": 243,
+    "sha256": "15d0b253ba4d1dd9ef1b8394a781cfb33dfd173ca6ce36494b588b918ed6e58c"
+  },
+  "qwen_FFN_PF_lut4_chunk_04of04.mlmodelc/coremldata.bin": {
+    "bytes": 981,
+    "sha256": "132d8fc36edc62d18c972264760ede381b33aa7b9c168a28d286a515d03fc5fa"
+  },
+  "qwen_FFN_PF_lut4_chunk_04of04.mlmodelc/metadata.json": {
+    "bytes": 10178,
+    "sha256": "319a64f83ac77a3fb0c2fef7e62bd240c811e98b70e0bc6a1e6b9ab44c2228b3"
+  },
+  "qwen_FFN_PF_lut4_chunk_04of04.mlmodelc/model.mil": {
+    "bytes": 705784,
+    "sha256": "33167d2adfb218747563de77fe97adb11866dfdf5565e8ea7c203994ad583f70"
+  },
+  "qwen_FFN_PF_lut4_chunk_04of04.mlmodelc/weights/weight.bin": {
+    "bytes": 459577216,
+    "sha256": "38d27443df6104534e04aad9f7dd6db387202ab9e3c45325f549e35a6e6b8115"
+  },
+  "qwen_embeddings_lut6.mlmodelc/analytics/coremldata.bin": {
+    "bytes": 243,
+    "sha256": "cf688b59441bcda2898ef83013ee4d1dfc59292e6ddbe2daa1e8369f1ffb720f"
+  },
+  "qwen_embeddings_lut6.mlmodelc/coremldata.bin": {
+    "bytes": 587,
+    "sha256": "64a5c71ef199dd68a7f7f13e7085c187cf4af10894432abaf87a7030b6fe6ce4"
+  },
+  "qwen_embeddings_lut6.mlmodelc/metadata.json": {
+    "bytes": 2105,
+    "sha256": "d43609467903fdbccf875ee982d56c396ae9225434f66f4a39807b93f624173c"
+  },
+  "qwen_embeddings_lut6.mlmodelc/model.mil": {
+    "bytes": 2786,
+    "sha256": "35b6b1095f1222abcd77d783334ddcc84fcd0c26e93e4e87e0df3901cc98a05b"
+  },
+  "qwen_embeddings_lut6.mlmodelc/weights/weight.bin": {
+    "bytes": 294148288,
+    "sha256": "a0e4c6e99a67e1679b016593eedd6afd67ff579294e5969e0a9f8e88d62bcc2a"
+  },
+  "qwen_lm_head_lut6.mlmodelc/analytics/coremldata.bin": {
+    "bytes": 243,
+    "sha256": "4acf2a04d7c95e4f2882eae58b6d7fb2765594a3abfd0894d12f454f02d87216"
+  },
+  "qwen_lm_head_lut6.mlmodelc/coremldata.bin": {
+    "bytes": 1107,
+    "sha256": "7fc3ddc327f4915d3157adc64c22cbca0b22873118a4297e18e152ca517a9b76"
+  },
+  "qwen_lm_head_lut6.mlmodelc/metadata.json": {
+    "bytes": 6787,
+    "sha256": "737ba2c402c123de149c270403ba4412c0bc1f99754858706c6fe441068a624f"
+  },
+  "qwen_lm_head_lut6.mlmodelc/model.mil": {
+    "bytes": 30459,
+    "sha256": "7cebccf914751a8a8ea883f0e9029aeb692b4bbefffc85c149cf0f9075015201"
+  },
+  "qwen_lm_head_lut6.mlmodelc/weights/weight.bin": {
+    "bytes": 294150208,
+    "sha256": "4f0146bac74eaf7416fea85046d79561fc9720cba06865bd6faf0e4a7de74648"
+  },
+  "tokenizer.json": {
+    "bytes": 11422654,
+    "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  },
+  "tokenizer_config.json": {
+    "bytes": 9377,
+    "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3"
+  },
+  "vocab.json": {
+    "bytes": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+}

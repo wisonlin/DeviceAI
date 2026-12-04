@@ -1,0 +1,19 @@
+.DS_Store
+.build/
+build/
+.tools/
+.venv*/
+Models/
+*.xcuserstate
+xcuserdata/
+__pycache__/
+*.pyc
+Resources/Development.json
+/Config/Signing.local.xcconfig
+
+# Keep measurements, local paths, screenshots and release records on this Mac.
+/reports/*
+!/reports/archived-models/
+!/reports/image-generation-candidates.json
+!/reports/pinhole-license-sources.json
+!/reports/pinhole-source-files.json

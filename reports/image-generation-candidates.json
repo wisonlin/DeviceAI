@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-10-27",
+  "status": "testflight_build_7_available",
+  "goal": {
+    "device": "iPhone 17 Pro Max",
+    "targetSeconds": 5,
+    "targetAssetBytes": 200000000,
+    "priority": "端到端速度优先，体积尽量接近 200 MB",
+    "timing": "从点击生成到完整图片可见，包含点击后发生的模型加载、提示词翻译、文字编码、采样、解码、保存和显示。预加载等待另外记录。",
+    "coldAndWarm": "分别记录第一张和连续生成；不得用暖推理或单个网络调用代替用户等待时间。",
+    "qualityChoice": "用户授权将轻量贴纸模式加入 TestFlight 试用；通用 SDXL 保留。256×256 专用模型仍有明显画质限制。"
+  },
+  "candidates": [
+    {
+      "name": "Pinhole-M",
+      "role": "贴纸、图标、像素画；不适合照片、复杂场景、人物和文字排版",
+      "resolution": "256×256",
+      "steps": "原模型默认 20 步；小网络，不是 LCM 权重",
+      "source": "https://huggingface.co/nuhmanpk/pinhole-m",
+      "revision": "b7a6e42ec47f92019079562850339aeac7407ac8",
+      "generatorSourceBytes": 68828928,
+      "generatorSHA256": "6f9a00c534729a9696dfac82251a36b045d8e186c0f6ba2c1d034f023b67a7c7",
+      "wholeCoreMLBytes": 199634057,
+      "iphoneEndToEndSeconds": null,
+      "publishedBenchmark": "作者报告 Kaggle CPU 3.661 秒 / 图；不是 iPhone 或本项目数据。仅生成网络为 68.83 MB FP16，仍需 CLIP ViT-B/32 文字编码器、分词器及 TAESD 解码器。",
+      "localState": "已内置原生 App，通过完整默认验收；TestFlight 0.1.0（7）已核验苹果处理、Beta 审核、私测组和指定账号访问。iPhone 五秒目标仍未实测。",
+      "precision": "FP16 Core ML .mlmodelc：生成器、CLIP 文字编码器、TAESD 解码器；另含 BPE 分词文件和前处理配置。",
+      "conversionManifest": "Models/pinhole-m-fp16/conversion.json"
+    },
+    {
+      "name": "Tiny-SD + LCM",
+      "role": "通用生图的轻量研究候选",
+      "resolution": "512×512 候选；实际速度和画质未测试",
+      "steps": "LCM 适配器作者提供 4 步示例；仍需核实适配、数值、画质和分发许可",
+      "source": "https://huggingface.co/segmind/tiny-sd",
+      "adapterSource": "https://huggingface.co/akameswa/lcm-lora-tiny-sd",
+      "wholeCoreMLBytes": null,
+      "iphoneEndToEndSeconds": null,
+      "publishedBenchmark": "Hugging Face 原始仓库列表约 1.06 GB；不是本项目转换后的实测安装体积。量化后的整体大小未知，不能宣称已有 200 MB 成品。",
+      "localState": "仅选型，未下载、未转换、未接入 App。"
+    },
+    {
+      "name": "SnapGen",
+      "role": "移动端低延迟的研究参考",
+      "resolution": "作者展示 1024×1024",
+      "steps": "不作为当前可交付模型",
+      "source": "https://snap-research.github.io/snapgen/",
+      "benchmarkSource": "https://newsroom.snap.com/ai-text-to-image-model-for-mobile-devices",
+      "wholeCoreMLBytes": null,
+      "iphoneEndToEndSeconds": null,
+      "publishedBenchmark": "Snap 官方报告 iPhone 16 Pro Max 约 1.4 秒；379M 指参数量，不能当作 379 MB 模型包。不是本项目实测。",
+      "localState": "本次查询未从官方项目页找到可下载权重链接，不能按已可部署的候选承诺。"
+    }
+  ]
+}

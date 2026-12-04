@@ -1,0 +1,35 @@
+{
+  "generator": "torch.randn CPU manual_seed, float32 little-endian; only fixtures use Torch noise; app uses SplitMix64 + Box-Muller",
+  "tokenizerFixText": false,
+  "sourceRevision": "b7a6e42ec47f92019079562850339aeac7407ac8",
+  "files": {
+    "noise-0.f32": {
+      "bytes": 16384,
+      "sha256": "2de63f00d50a03ca652c593c2a3e7f06c108110aa9f3b24419e30ff193b1fb68"
+    },
+    "noise-1.f32": {
+      "bytes": 16384,
+      "sha256": "3d37d33f076fa4fce93516f49ca99228329a6fa4236f82e6170359c26f95a14a"
+    },
+    "noise-2.f32": {
+      "bytes": 16384,
+      "sha256": "ae71784d3999455a0f596d696dbc549a1d3ceaa72af087fe129f3e2ea03d66f9"
+    },
+    "reference-2.png": {
+      "bytes": 39841,
+      "sha256": "eed9286c28e6b1d23219fb417b299911a47c81766fd7ebbabcad1dbc9d18366f"
+    },
+    "reference-0.png": {
+      "bytes": 48256,
+      "sha256": "b8e2f12ca19ebd88f96fbbf3393b70c6a36d772618d30d65632a32b0284b06b9"
+    },
+    "reference-1.png": {
+      "bytes": 28386,
+      "sha256": "2380bccddd072c30cc3e8327f57a6ce068810fcc123eace94319356cf29ddbe9"
+    },
+    "tokens.json": {
+      "bytes": 19887,
+      "sha256": "66b9b66558f1b7b72b9fd212175779198b07ead5d61b89b7aaf513d8f495c952"
+    }
+  }
+}

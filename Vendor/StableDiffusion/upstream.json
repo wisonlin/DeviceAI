@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/apple/ml-stable-diffusion",
+  "revision": "ea2805dc1945be20561c77e5f6d1d9a5a637cda2",
+  "excluded": [
+    "StableDiffusion3Pipeline+Resources.swift",
+    "StableDiffusion3Pipeline.swift",
+    "T5Tokenizer.swift",
+    "TextEncoderT5.swift"
+  ],
+  "changes": "SDXL and SD runtime sources unchanged. SD3/T5 omitted to avoid incompatible transformer dependency."
+}

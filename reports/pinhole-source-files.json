@@ -1,0 +1,86 @@
+{
+  "build/image-research/clip/pytorch_model.bin": {
+    "repository": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "bytes": 605247071,
+    "sha256": "a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f",
+    "sourceFile": "pytorch_model.bin"
+  },
+  "build/image-research/clip/config.json": {
+    "repository": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "bytes": 4186,
+    "sha256": "b575ef3c36f2a057fa19e221650105052d61cc9c1a972ec15019c6261ec98770",
+    "sourceFile": "config.json"
+  },
+  "build/image-research/clip/vocab.json": {
+    "repository": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "bytes": 862328,
+    "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363",
+    "sourceFile": "vocab.json"
+  },
+  "build/image-research/clip/merges.txt": {
+    "repository": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "bytes": 524657,
+    "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85",
+    "sourceFile": "merges.txt"
+  },
+  "build/image-research/clip/tokenizer_config.json": {
+    "repository": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "bytes": 592,
+    "sha256": "34b7336e4bee12e0a9730eaf5189f582ef3c3eea5027f65730e5717256755aad",
+    "sourceFile": "tokenizer_config.json"
+  },
+  "build/image-research/clip/special_tokens_map.json": {
+    "repository": "openai/clip-vit-base-patch32",
+    "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "bytes": 389,
+    "sha256": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf",
+    "sourceFile": "special_tokens_map.json"
+  },
+  "build/image-research/taesd/diffusion_pytorch_model.safetensors": {
+    "repository": "madebyollin/taesd",
+    "revision": "614f76814bbe30edbe2e627ace1c2234c81a2c0e",
+    "bytes": 9793292,
+    "sha256": "db169d69145ec4ff064e49d99c95fa05d3eb04ee453de35824a6d0f325513549",
+    "sourceFile": "diffusion_pytorch_model.safetensors"
+  },
+  "build/image-research/taesd/config.json": {
+    "repository": "madebyollin/taesd",
+    "revision": "614f76814bbe30edbe2e627ace1c2234c81a2c0e",
+    "bytes": 597,
+    "sha256": "3ebefd1aa96ac474cc6430fe6ea81febccf7ee82461715691ee9315c884adeef",
+    "sourceFile": "config.json"
+  },
+  "build/image-research/pinhole-m/pinhole.py": {
+    "repository": "nuhmanpk/pinhole-m",
+    "revision": "b7a6e42ec47f92019079562850339aeac7407ac8",
+    "bytes": 10114,
+    "sha256": "fc8e21c3e4ec8cec576935e6d9ac8509ccd66f6c19f03ade88a31f93cf0ff920",
+    "sourceFile": "pinhole.py"
+  },
+  "build/image-research/pinhole-m/config.json": {
+    "repository": "nuhmanpk/pinhole-m",
+    "revision": "b7a6e42ec47f92019079562850339aeac7407ac8",
+    "bytes": 508,
+    "sha256": "c6688032271e07cfa449e30125c49e870b73f62fabaf41d9e2ac1aa56acc040e",
+    "sourceFile": "config.json"
+  },
+  "build/image-research/pinhole-m/model.safetensors": {
+    "repository": "nuhmanpk/pinhole-m",
+    "revision": "b7a6e42ec47f92019079562850339aeac7407ac8",
+    "bytes": 68828928,
+    "sha256": "6f9a00c534729a9696dfac82251a36b045d8e186c0f6ba2c1d034f023b67a7c7",
+    "sourceFile": "model.safetensors"
+  },
+  "build/image-research/pinhole-m/README.md": {
+    "repository": "nuhmanpk/pinhole-m",
+    "revision": "b7a6e42ec47f92019079562850339aeac7407ac8",
+    "bytes": 5956,
+    "sha256": "104e401bd0a1554aca20fe80db83c8ea82ff86c30775136569378574dd0d4cd1",
+    "sourceFile": "README.md"
+  }
+}

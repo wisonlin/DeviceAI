@@ -1,0 +1,6 @@
+# License
+
+The Pinhole **weights** are released under the **CreativeML Open RAIL++-M** license, inherited from the teacher [PixArt-alpha/PixArt-LCM-XL-2-1024-MS](https://huggingface.co/PixArt-alpha/PixArt-LCM-XL-2-1024-MS), because Pinhole was trained on images that model generated.
+You must follow its use-based restrictions (for example: no illegal content, no content that harms or exploits minors, no disinformation, no harassment or defamation, no unauthorised personal data) and pass them on to anyone you redistribute to.
+
+`pinhole.py` (code) is Apache-2.0. CLIP ViT-B/32 (text encoder) and TAESD (decoder) are MIT-licensed and downloaded from their own repos.

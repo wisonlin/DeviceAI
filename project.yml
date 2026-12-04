@@ -1,0 +1,277 @@
+name: DeviceAI
+configs:
+  Debug: debug
+  Release: release
+  TestFlight: release
+configFiles:
+  Debug: Config/Signing.xcconfig
+  Release: Config/Signing.xcconfig
+  TestFlight: Config/Signing.xcconfig
+options:
+  bundleIdPrefix: studio.deviceai
+  deploymentTarget:
+    macOS: "15.0"
+    iOS: "18.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "15.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    ENABLE_APP_SANDBOX: NO
+    ARCHS: arm64
+packages:
+  DeviceAIPhonemizers:
+    path: Vendor/DeviceAIPhonemizers
+  StableDiffusion:
+    path: Vendor/StableDiffusion
+  Anemll:
+    path: .tools/Anemll/anemll-swift-cli
+  WhisperKit:
+    url: https://github.com/argmaxinc/WhisperKit.git
+    exactVersion: 1.1.1
+  Transformers:
+    url: https://github.com/huggingface/swift-transformers
+    branch: main
+targets:
+  DeviceAIMac:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/App
+      - Sources/Core
+      - path: Resources
+        excludes: [Development.json]
+        buildPhase: resources
+    dependencies:
+      - package: DeviceAIPhonemizers
+      - package: WhisperKit
+        product: WhisperKit
+      - package: Anemll
+        product: AnemllCore
+      - package: Transformers
+        product: Tokenizers
+      - package: StableDiffusion
+        product: StableDiffusion
+    info:
+      path: build/Info.plist
+      properties:
+        CFBundleDisplayName: DeviceAI
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        LSApplicationCategoryType: public.app-category.video
+        NSHighResolutionCapable: true
+        NSHumanReadableCopyright: "DeviceAI · Local intelligence"
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Video
+            CFBundleTypeRole: Viewer
+            LSItemContentTypes: [public.movie, public.audio]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.deviceai.mac
+        COMBINE_HIDPI_IMAGES: YES
+  DeviceAICLI:
+    type: tool
+    platform: macOS
+    sources:
+      - Sources/Core
+      - Sources/CLI
+    dependencies:
+      - package: DeviceAIPhonemizers
+      - package: WhisperKit
+        product: WhisperKit
+      - package: Anemll
+        product: AnemllCore
+      - package: Transformers
+        product: Tokenizers
+      - package: StableDiffusion
+        product: StableDiffusion
+    settings:
+      base:
+        PRODUCT_NAME: deviceai
+  DeviceAI:
+    type: application
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - Sources/iOS
+      - Sources/Core
+      - path: Resources
+        excludes: [Development.json]
+        buildPhase: resources
+      - path: build/BundledModels/Models
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: DeviceAIPhonemizers
+      - target: AssetDownloader
+        embed: true
+      - package: WhisperKit
+        product: WhisperKit
+      - package: Transformers
+        product: Tokenizers
+      - package: StableDiffusion
+        product: StableDiffusion
+    info:
+      path: build/iOS-Info.plist
+      properties:
+        CFBundleDisplayName: 随身 AI
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "11"
+        BAAppGroupID: group.studio.deviceai.models
+        BAHasManagedAssetPacks: true
+        BAUsesAppleHosting: true
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: {}
+        UIBackgroundModes: [processing]
+        BGTaskSchedulerPermittedIdentifiers: ["studio.deviceai.iphone.inference.*"]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSPhotoLibraryAddUsageDescription: 将你选择保存的图片或字幕视频添加到相册。
+        NSPhotoLibraryUsageDescription: 在本机为你授权的照片准备索引，以便按日期、地点和画面快速搜索。
+        PHPhotoLibraryPreventAutomaticLimitedAccessAlert: true
+        LSSupportsOpeningDocumentsInPlace: true
+        UIFileSharingEnabled: true
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: 视频与音频
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [public.movie, public.audio]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.deviceai.iphone
+        DEVELOPMENT_TEAM: "$(DEVICEAI_DEVELOPMENT_TEAM)"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: Apple Development
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: Config/DeviceAI.entitlements
+      configs:
+        TestFlight:
+          CODE_SIGN_STYLE: Manual
+          CODE_SIGN_IDENTITY: "iPhone Distribution"
+          PROVISIONING_PROFILE_SPECIFIER: "$(DEVICEAI_TESTFLIGHT_APP_PROFILE)"
+  AssetDownloader:
+    type: extensionkit-extension
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources: [Sources/AssetDownloader]
+    info:
+      path: build/AssetDownloader-Info.plist
+      properties:
+        CFBundleDisplayName: 随身 AI 模型
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "11"
+        EXAppExtensionAttributes:
+          EXExtensionPointIdentifier: com.apple.background-asset-downloader-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.deviceai.iphone.models
+        DEVELOPMENT_TEAM: "$(DEVICEAI_DEVELOPMENT_TEAM)"
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: Apple Development
+        CODE_SIGN_ENTITLEMENTS: Config/AssetDownloader.entitlements
+        TARGETED_DEVICE_FAMILY: "1"
+        SKIP_INSTALL: YES
+      configs:
+        TestFlight:
+          CODE_SIGN_STYLE: Manual
+          CODE_SIGN_IDENTITY: "iPhone Distribution"
+          PROVISIONING_PROFILE_SPECIFIER: "$(DEVICEAI_TESTFLIGHT_DOWNLOADER_PROFILE)"
+  DeviceAIPhoneTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - path: Tests
+        excludes: [Fixtures/Speech, Fixtures/Pinhole]
+      - Sources/Core
+      - Sources/iOS/MobileStore.swift
+      - Sources/iOS/BackgroundInference.swift
+      - Sources/iOS/PendingImageGeneration.swift
+      - Sources/iOS/CaptionVideoExporter.swift
+      - Sources/iOS/PhotoAlbumSearch.swift
+      - path: Resources/Demo.mp4
+        buildPhase: resources
+      - path: Tests/Fixtures/Pinhole
+        type: folder
+        buildPhase: resources
+      - path: Tests/Fixtures/Speech
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: DeviceAIPhonemizers
+      - target: DeviceAI
+      - package: WhisperKit
+        product: WhisperKit
+      - package: Transformers
+        product: Tokenizers
+      - package: StableDiffusion
+        product: StableDiffusion
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        DEVELOPMENT_TEAM: "$(DEVICEAI_DEVELOPMENT_TEAM)"
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: Apple Development
+        PRODUCT_BUNDLE_IDENTIFIER: studio.deviceai.phone-tests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/DeviceAI.app/DeviceAI"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  DeviceAIUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources:
+      - UITests
+    dependencies:
+      - target: DeviceAI
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: DeviceAI
+  DeviceAITests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - Tests
+      - Sources/Core/Subtitle.swift
+      - Sources/Core/ChineseTokenizer.swift
+      - Sources/Core/TokenBudgetSplitter.swift
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  DeviceAISpeechTests:
+    build:
+      targets:
+        DeviceAIPhoneTests: all
+    test:
+      targets: [DeviceAIPhoneTests]
+  DeviceAICLI:
+    build:
+      targets:
+        DeviceAICLI: all
+  DeviceAI:
+    build:
+      targets:
+        DeviceAI: all
+    test:
+      targets: [DeviceAIPhoneTests, DeviceAIUITests]
+  DeviceAIPhotoSpeed:
+    build:
+      targets:
+        DeviceAI: all
+    test:
+      targets:
+        - name: DeviceAIUITests
+          selectedTests:
+            - PhotoSearchSpeedTests/testLargeAlbumReturnsBeforeIndexCompletesAndAcceptsAnotherQuery
+  DeviceAIMac:
+    build:
+      targets:
+        DeviceAIMac: all
+        DeviceAICLI: all
+    test:
+      targets: [DeviceAITests]

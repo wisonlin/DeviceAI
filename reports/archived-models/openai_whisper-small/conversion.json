@@ -1,0 +1,140 @@
+{
+  "originalRepository": "openai/whisper-small",
+  "originalRevision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+  "originalCheckpointSHA256": "1d7734884874f1a1513ed9aa760a4f8e97aaa02fd6d93a3a85d27b2ae9ca596b",
+  "convertedLocally": true,
+  "converterRepository": "https://github.com/argmaxinc/whisperkittools",
+  "converterRevision": "84f77a83c8f530022ae55fbb1a64b3351ef63c7a",
+  "precision": "INT8 weights / FP16 compute",
+  "quantization": {
+    "bits": 8,
+    "mode": "linear_symmetric",
+    "granularity": "per_channel"
+  },
+  "createdAt": "2026-10-23T16:16:30.045073+00:00",
+  "versions": {
+    "torch": "2.5.0",
+    "coremltools": "9.0",
+    "transformers": "4.53.0"
+  },
+  "files": {
+    "AudioEncoder.mlmodelc/analytics/coremldata.bin": {
+      "bytes": 243,
+      "sha256": "3ebade61d6a4d88ec562ee85be65862dd6e61b92e6c0985ed039316ca4f2e5d6"
+    },
+    "AudioEncoder.mlmodelc/coremldata.bin": {
+      "bytes": 408,
+      "sha256": "ca6465b3fbde161a85f1d62efeaa0cffb713280e9c48c2fdb01a8814b5bde412"
+    },
+    "AudioEncoder.mlmodelc/metadata.json": {
+      "bytes": 1976,
+      "sha256": "ec6de1a8b2d5a6c451d5d43b9354f9bd92d8d29e4cd169922c00c70b1205df7a"
+    },
+    "AudioEncoder.mlmodelc/model.mil": {
+      "bytes": 2264426,
+      "sha256": "f07ea06e0d0c87bd864a971d89001d2f5af715e9b9a325122f258ca25650aa53"
+    },
+    "AudioEncoder.mlmodelc/weights/weight.bin": {
+      "bytes": 88460672,
+      "sha256": "b392e5d8dea0ee169a173dae12d8d1bc1711400486f53da7a115d38a7838761d"
+    },
+    "MelSpectrogram.mlmodelc/analytics/coremldata.bin": {
+      "bytes": 243,
+      "sha256": "4213eab3198e41a5dca0118e984cb160406d98fee6f1d86e7c42d93cd7742ea8"
+    },
+    "MelSpectrogram.mlmodelc/coremldata.bin": {
+      "bytes": 389,
+      "sha256": "3c91d500ddf087de7dc6680ff2db540100eba8e45bfde845d5ce19ed782f6b20"
+    },
+    "MelSpectrogram.mlmodelc/metadata.json": {
+      "bytes": 1947,
+      "sha256": "6e1e9f1d20348912b6524ce3a533a2c5190b1c33272e15a82fab0662016f0f29"
+    },
+    "MelSpectrogram.mlmodelc/model.mil": {
+      "bytes": 10133,
+      "sha256": "5c6e9fd69474ea61bb3d223b0dcde27fcc3de9498f647440130567c76e785f07"
+    },
+    "MelSpectrogram.mlmodelc/weights/weight.bin": {
+      "bytes": 354080,
+      "sha256": "801024dbc7a89c677be1f8b285de3409e35f7d1786c9c8d9d0d6842ac57a1c83"
+    },
+    "TextDecoder.mlmodelc/analytics/coremldata.bin": {
+      "bytes": 243,
+      "sha256": "2fe7a98ceacd078d30eb10587decd226b2319fe02244252dc2d3eb189af1a0f4"
+    },
+    "TextDecoder.mlmodelc/coremldata.bin": {
+      "bytes": 694,
+      "sha256": "e22ec35fe90d3737b1e00dde9463e8d80849f3701f54aa9f7a6137f05b5b00d2"
+    },
+    "TextDecoder.mlmodelc/metadata.json": {
+      "bytes": 4917,
+      "sha256": "f82971487b038ff6c668c9bfe855ea3ebbe74e2493f71047f23fffd1a52523fd"
+    },
+    "TextDecoder.mlmodelc/model.mil": {
+      "bytes": 412893,
+      "sha256": "232e8d08b09db065712aca8e81a3127a4f3a068e2cd3162cb68c3496c21907aa"
+    },
+    "TextDecoder.mlmodelc/weights/weight.bin": {
+      "bytes": 154273266,
+      "sha256": "c70aca83e034be100222c585453126817a72138ba5f0e857ae1e9dd01fbf27b0"
+    },
+    "added_tokens.json": {
+      "bytes": 34604,
+      "sha256": "9715fd2243b6f06a5858b5e32950d2853f73dd5bc201aafcf76f5082a2d8acd1"
+    },
+    "config.json": {
+      "bytes": 1967,
+      "sha256": "e6a2b489da1b5aed65a8eb8d1e7466fa867ad5643a8bc138ba708bd56b2875c4"
+    },
+    "generation_config.json": {
+      "bytes": 3868,
+      "sha256": "71565b8ef50d0bf7a1193ed4bbed195b94e70c18894d81bba2f1233dcec3ab53"
+    },
+    "int8-validation.json": {
+      "bytes": 243,
+      "sha256": "1c462f99250b6fa533da6a74eeabd4994482bfc8f5eb7e015c70b3db3cc68db3"
+    },
+    "merges.txt": {
+      "bytes": 493869,
+      "sha256": "2df2990a395e35e8dfbc7511e08c12d56018d8d04691e0133e5d63b21e154dc6"
+    },
+    "normalizer.json": {
+      "bytes": 52666,
+      "sha256": "bf1c507dc8724ca9cf9903640dacfb69dae2f00edee4f21ceba106a7392f26dd"
+    },
+    "preprocessor_config.json": {
+      "bytes": 184990,
+      "sha256": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666"
+    },
+    "special_tokens_map.json": {
+      "bytes": 2194,
+      "sha256": "e67ae3a0aaa99abcd9f187138e12db1f65c16a14761c50ef10eef2c174a7a691"
+    },
+    "tokenizer.json": {
+      "bytes": 2480466,
+      "sha256": "27fc476bfe7f17299480be2273fc0608e4d5a99aba2ab5dec5374b4482d1a566"
+    },
+    "tokenizer_config.json": {
+      "bytes": 282683,
+      "sha256": "2a4c4281cf9f51ac6ccc406fdc711a087afe6530f671fa7b80953edc498275ce"
+    },
+    "vocab.json": {
+      "bytes": 835550,
+      "sha256": "8f680bba319e01a653d2e8a5dbc17a9157179e0576e6ce74ce0c06356c6e24f9"
+    }
+  },
+  "quantizationValidation": [
+    {
+      "component": "TextDecoder",
+      "psnrVsFP16": 44.50919151306152,
+      "minimumPSNR": 25,
+      "passed": true
+    },
+    {
+      "component": "AudioEncoder",
+      "psnrVsFP16": 59.71785545349121,
+      "minimumPSNR": 25,
+      "passed": true
+    }
+  ]
+}

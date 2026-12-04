@@ -1,0 +1,23 @@
+{
+  "Pinhole-M-Model.txt": {
+    "url": "https://huggingface.co/nuhmanpk/pinhole-m/resolve/b7a6e42ec47f92019079562850339aeac7407ac8/LICENSE.md",
+    "bytes": 669,
+    "sha256": "fec355b52526e69e9868b1acdb4aa6d23f50403bf8be32a247b5d744f537346b"
+  },
+  "CLIP-Model.txt": {
+    "url": "https://raw.githubusercontent.com/openai/CLIP/main/LICENSE",
+    "bytes": 1064,
+    "sha256": "987e63b32f6c89ff5160e429458a872ff048e6860b590a3912e938f9da8f14db"
+  },
+  "TAESD-Model.txt": {
+    "url": "https://raw.githubusercontent.com/madebyollin/taesd/main/LICENSE",
+    "bytes": 1073,
+    "sha256": "261497cf8e9ed613ed1fa5ddf48af32cdf50545b2ccd9edd7eacc91fb9255d6e"
+  },
+  "Pinhole-OpenRAIL.txt": {
+    "source": "Resources/Licenses/SDXL-Model.txt",
+    "sha256": "86e85e4cfa763075dccd0a0dfac3b68192ca09c7bf019df582069f8810c2801f",
+    "bytes": 14499,
+    "note": "Standard Open RAIL++-M text; teacher repository does not include a license file"
+  }
+}
